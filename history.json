@@ -1947,5 +1947,10 @@
     "back_price": 203.0,
     "back_airline": "Jetstar",
     "nights": 2
+  },
+  {
+    "checked_at": "2026-11-29 05:13",
+    "route": "AVV-SYD",
+    "total": null
   }
 ]
