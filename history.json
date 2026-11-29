@@ -1952,5 +1952,10 @@
     "checked_at": "2026-11-29 05:13",
     "route": "AVV-SYD",
     "total": null
+  },
+  {
+    "checked_at": "2026-11-29 14:00",
+    "route": "AVV-SYD",
+    "total": null
   }
 ]
