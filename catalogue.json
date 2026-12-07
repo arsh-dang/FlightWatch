@@ -5,8 +5,8 @@
     "flight_no": "JQ 605",
     "airline": "Jetstar",
     "time": "08:10",
-    "price": 244.0,
-    "seen": "2026-11-28 14:52"
+    "price": 295.0,
+    "seen": "2026-12-07 14:23"
   },
   {
     "route": "AVV-SYD",
@@ -14,8 +14,8 @@
     "flight_no": "JQ 609",
     "airline": "Jetstar",
     "time": "12:30",
-    "price": 244.0,
-    "seen": "2026-11-28 14:52"
+    "price": 351.0,
+    "seen": "2026-12-07 14:23"
   },
   {
     "route": "AVV-SYD",
@@ -23,17 +23,8 @@
     "flight_no": "JQ 615",
     "airline": "Jetstar",
     "time": "14:00",
-    "price": 244.0,
-    "seen": "2026-11-28 14:52"
-  },
-  {
-    "route": "AVV-SYD",
-    "dir": "back",
-    "flight_no": "JQ 613",
-    "airline": "Jetstar",
-    "time": "17:00",
-    "price": 203.0,
-    "seen": "2026-11-28 14:52"
+    "price": 351.0,
+    "seen": "2026-12-07 14:23"
   },
   {
     "route": "AVV-SYD",
@@ -46,12 +37,21 @@
   },
   {
     "route": "AVV-SYD",
+    "dir": "back",
+    "flight_no": "JQ 613",
+    "airline": "Jetstar",
+    "time": "21:45",
+    "price": 244.0,
+    "seen": "2026-12-07 14:23"
+  },
+  {
+    "route": "AVV-SYD",
     "dir": "out",
     "flight_no": "JQ 602",
     "airline": "Jetstar",
     "time": "06:00",
     "price": 418.0,
-    "seen": "2026-11-28 14:52"
+    "seen": "2026-12-07 14:23"
   },
   {
     "route": "AVV-SYD",
@@ -59,8 +59,8 @@
     "flight_no": "JQ 608",
     "airline": "Jetstar",
     "time": "10:20",
-    "price": 611.0,
-    "seen": "2026-11-28 14:52"
+    "price": 203.0,
+    "seen": "2026-12-07 14:23"
   },
   {
     "route": "AVV-SYD",
@@ -68,8 +68,8 @@
     "flight_no": "JQ 614",
     "airline": "Jetstar",
     "time": "11:40",
-    "price": 351.0,
-    "seen": "2026-11-28 06:26"
+    "price": 203.0,
+    "seen": "2026-12-07 14:23"
   },
   {
     "route": "AVV-SYD",
@@ -77,8 +77,8 @@
     "flight_no": "JQ 610",
     "airline": "Jetstar",
     "time": "14:50",
-    "price": 611.0,
-    "seen": "2026-11-28 14:52"
+    "price": 244.0,
+    "seen": "2026-12-07 14:23"
   },
   {
     "route": "AVV-SYD",
