@@ -5,8 +5,8 @@
     "flight_no": "JQ 603",
     "airline": "Jetstar",
     "time": "06:00",
-    "price": 184.0,
-    "seen": "2026-12-25 13:29"
+    "price": 160.0,
+    "seen": "2026-12-26 04:12"
   },
   {
     "route": "AVV-SYD",
@@ -15,7 +15,7 @@
     "airline": "Jetstar",
     "time": "08:10",
     "price": 184.0,
-    "seen": "2026-12-25 13:29"
+    "seen": "2026-12-26 04:12"
   },
   {
     "route": "AVV-SYD",
@@ -24,7 +24,7 @@
     "airline": "Jetstar",
     "time": "12:30",
     "price": 225.0,
-    "seen": "2026-12-25 13:29"
+    "seen": "2026-12-26 04:12"
   },
   {
     "route": "AVV-SYD",
@@ -33,7 +33,7 @@
     "airline": "Jetstar",
     "time": "14:00",
     "price": 276.0,
-    "seen": "2026-12-25 13:29"
+    "seen": "2026-12-26 04:12"
   },
   {
     "route": "AVV-SYD",
@@ -41,8 +41,8 @@
     "flight_no": "JQ 611",
     "airline": "Jetstar",
     "time": "18:45",
-    "price": 225.0,
-    "seen": "2026-12-25 13:29"
+    "price": 184.0,
+    "seen": "2026-12-26 04:12"
   },
   {
     "route": "AVV-SYD",
@@ -50,8 +50,8 @@
     "flight_no": "JQ 613",
     "airline": "Jetstar",
     "time": "21:45",
-    "price": 184.0,
-    "seen": "2026-12-25 13:29"
+    "price": 160.0,
+    "seen": "2026-12-26 04:12"
   },
   {
     "route": "AVV-SYD",
@@ -59,8 +59,8 @@
     "flight_no": "JQ 602",
     "airline": "Jetstar",
     "time": "06:00",
-    "price": 225.0,
-    "seen": "2026-12-25 13:29"
+    "price": 276.0,
+    "seen": "2026-12-26 04:12"
   },
   {
     "route": "AVV-SYD",
@@ -69,7 +69,7 @@
     "airline": "Jetstar",
     "time": "08:10",
     "price": 225.0,
-    "seen": "2026-12-25 13:29"
+    "seen": "2026-12-26 04:12"
   },
   {
     "route": "AVV-SYD",
@@ -77,8 +77,8 @@
     "flight_no": "JQ 608",
     "airline": "Jetstar",
     "time": "10:20",
-    "price": 225.0,
-    "seen": "2026-12-25 13:29"
+    "price": 276.0,
+    "seen": "2026-12-26 04:12"
   },
   {
     "route": "AVV-SYD",
@@ -86,8 +86,8 @@
     "flight_no": "JQ 614",
     "airline": "Jetstar",
     "time": "11:40",
-    "price": 225.0,
-    "seen": "2026-12-25 13:29"
+    "price": 276.0,
+    "seen": "2026-12-26 04:12"
   },
   {
     "route": "AVV-SYD",
@@ -96,7 +96,7 @@
     "airline": "Jetstar",
     "time": "14:50",
     "price": 225.0,
-    "seen": "2026-12-25 13:29"
+    "seen": "2026-12-26 04:12"
   },
   {
     "route": "AVV-SYD",
@@ -105,6 +105,6 @@
     "airline": "Jetstar",
     "time": "20:55",
     "price": 225.0,
-    "seen": "2026-12-25 13:29"
+    "seen": "2026-12-26 04:12"
   }
 ]
