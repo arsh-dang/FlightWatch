@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "last_seen": 313.0,
-  "checked_at": "2026-12-29 15:13",
+  "checked_at": "2026-12-30 04:56",
   "routes": {
     "AVV-SYD": {
-      "last_seen": 535.0
+      "last_seen": 501.0
     }
   }
 }
