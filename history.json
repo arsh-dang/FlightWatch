@@ -2572,5 +2572,19 @@
     "back_price": 225.0,
     "back_airline": "Jetstar",
     "nights": 1
+  },
+  {
+    "checked_at": "2027-01-01 04:51",
+    "route": "AVV-SYD",
+    "total": 450.0,
+    "out_day": "2027-01-02",
+    "out_time": "06:00",
+    "out_price": 225.0,
+    "out_airline": "Jetstar",
+    "back_day": "2027-01-04",
+    "back_time": "14:00",
+    "back_price": 225.0,
+    "back_airline": "Jetstar",
+    "nights": 2
   }
 ]
