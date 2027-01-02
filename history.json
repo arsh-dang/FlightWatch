@@ -2601,5 +2601,10 @@
     "checked_at": "2027-01-02 13:39",
     "route": "AVV-SYD",
     "total": null
+  },
+  {
+    "checked_at": "2027-01-03 03:52",
+    "route": "AVV-SYD",
+    "total": null
   }
 ]
